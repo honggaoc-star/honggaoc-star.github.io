@@ -8,7 +8,7 @@ This repository hosts the account-level GitHub Pages site at <https://honggaoc-s
 
 - Public personal research site on GitHub Pages.
 - The root `index.html` is the primary orientation page.
-- Homepage information hierarchy: question-led Research, four featured publications and three representative Additional Papers, differentiated Applied Work, Essays & Reflections, and About.
+- Homepage information hierarchy: question-led Research, four featured publications and four representative Additional Papers, differentiated Applied Work, Essays & Reflections, and About.
 - Research and publication pathways place broader inquiries into understanding, prediction, society, institutions, luck, and human experience alongside AI-specific research while keeping independent claims and evidence distinct.
 - Applied Work distinguishes PAIM's bounded v0.1 release, private/internal APRM, and the three public educational or family-reading prototypes.
 - Publication links are reader-first: homepage titles open canonical PDFs where available, while the complete directory uses consistent reading and research-record links. Research Lab working papers remain distinct from Essays & Reflections.
@@ -19,7 +19,7 @@ This repository hosts the account-level GitHub Pages site at <https://honggaoc-s
 
 - `index.html` - question-led homepage with selected publications
 - `publications/` - complete current publication directory
-- `papers/` - eight reader-oriented publication overviews with approved abstracts and authoritative manuscript links
+- `papers/` - reader-oriented publication overviews with approved abstracts and authoritative manuscript links
 - `about/` - present research, approach, intellectual continuity, professional and academic background, and external links
 - `projects/` - retained compatibility and support exhibit pages for independent applied-work sites
 - `background/` - retained support routes for the earlier-research record
@@ -32,13 +32,13 @@ This repository hosts the account-level GitHub Pages site at <https://honggaoc-s
 
 ## Homepage publication selection
 
-Featured, in order: Why Important Questions Are Often Difficult; AI Evolution as an Advancing Approximation Frontier; Inequality in the Context of a Mechanical Model of Society; A Second Life. Additional Papers, in order: Prediction–Attribution Conjugacy in Adaptive Decision Problems; An Analytical Framework for Error and Hallucination in Deployed Generative AI Systems; The Value and Evolution of Governance.
+Featured, in order: Distraction May Be What We Miss; Why Important Questions Are Often Difficult; Inequality in the Context of a Mechanical Model of Society; A Second Life. Additional Papers, in order: AI Evolution as an Advancing Approximation Frontier; Prediction–Attribution Conjugacy in Adaptive Decision Problems; An Analytical Framework for Error and Hallucination in Deployed Generative AI Systems; The Value and Evolution of Governance. The first of seven Research Questions introduces the foundational paper's inquiry into attention and distraction.
 
-These are representative reader entry points, not a ranking. All 17 current works remain available through the Publications directory.
+These are representative reader entry points, not a ranking. All 18 current works remain available through the Publications directory.
 
 ## Publications and External Project Destinations
 
-The [Publications directory](publications/index.html) lists all 17 current works, including their reading links, research records and available overviews. See [publication navigation maintenance](docs/PUBLICATIONS.md) for scope and checks.
+The [Publications directory](publications/index.html) lists all 18 current works, including their reading links, research records and available overviews. See [publication navigation maintenance](docs/PUBLICATIONS.md) for its historical design checkpoint.
 
 - Earlier Research: <https://honggaoc-star.github.io/practical-ai-sense/past-research.html>
 - Evidence-Centered AI Evaluation working paper: <https://honggaoc-star.github.io/practical-ai-evaluation/working-paper.html>
