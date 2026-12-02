@@ -1,5 +1,11 @@
 # Release Notes
 
+## December 2026 — Foundational paper on the homepage
+
+- Add a research-question entry for attention-dragging and distraction, linking the published v1.1 working paper, its overview, and Zenodo DOI.
+- Feature *Distraction May Be What We Miss* first in Selected Publications; move *AI Evolution as an Advancing Approximation Frontier* to Additional Papers while retaining its reading and research links.
+- Preserve four featured cards, existing visual design and navigation, and all other publication and research entries.
+
 ## Draft — Broad Reader Entry homepage selection
 
 - Reorder Selected Publications into the approved four featured works and three complementary Additional Papers, retaining existing card/list designs and publication destinations.
