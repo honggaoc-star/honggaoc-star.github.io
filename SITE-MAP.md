@@ -3,15 +3,15 @@
 ## Public orientation
 
 - `index.html` - research-centered personal homepage
-  - `#research` - six concise question-led entry points spanning understanding, prediction, society and human experience, AI evaluation, AI value/risk/management, and provenance
-  - `#publications` - four featured publications, three representative Additional Papers, and a View all publications link, with current versioned PDF and paper-level README links for Word copies, version history, and research context
+  - `#research` - seven question-led entry points spanning AI discovery and intellectual exploration, understanding, prediction, society and human experience, AI evaluation, AI value/risk/management, and provenance
+  - `#publications` - four featured publications, four representative Additional Papers, and a View all publications link, with current reading, overview, and research-record links where available
   - `#applied-work` - differentiated released, private/internal, and public prototype work, including PAIM and APRM
   - `#project-cards` - retained compatibility fragment within Applied Work
   - `#connections` - retained compatibility fragment; related reading paths remain in research entries and canonical publication records
   - `#reflections` - Essays & Reflections, kept distinct from the Research Lab working papers: a featured September 2026 completed manuscript (v1.1, 54 pages, with its approved cover illustration) above the reader-facing four-essay index and the separate, shorter Life Views collection
     - `#how-we-get-where-we-are` - featured manuscript block for *How We Get Where We Are*
   - `#about` - concise background and external links
-- `publications/index.html` (`/publications/`) - complete current directory: seven Research-Lab working papers, five AI research publications (including Evidence-Centered AI Evaluation), four essays and one longer manuscript
+- `publications/index.html` (`/publications/`) - complete current directory: seven Research-Lab working papers, six AI research publications (including the ADFAIR foundational paper and Evidence-Centered AI Evaluation), four essays and one longer manuscript
 - `about/index.html` - present research, approach, intellectual continuity, professional and academic background, and external links
 
 ## Preserved support routes
@@ -38,7 +38,7 @@ The visible Related Paths section was removed to reduce duplication, while its `
 
 ## Current publication coverage
 
-The Publications directory is the complete current record: 16 approved Research-Lab/AI-Risk-Management editions plus the independent Evidence-Centered AI Evaluation paper. It links all eight paper overviews and preserves authoritative reading and research-record destinations. The homepage remains selective; its three Additional Papers are Prediction–Attribution, Analytical Framework, and Governance. No manuscript assets are hosted here.
+The Publications directory lists 18 current works, including the ADFAIR foundational working paper. It links nine paper overviews and preserves the available reading and research-record destinations. The homepage remains selective; its four Additional Papers are AI Evolution, Prediction–Attribution, Analytical Framework, and Governance. No manuscript assets are hosted here.
 
 ## Paper discovery pilot
 
@@ -65,6 +65,6 @@ All seven Research-Lab working papers now have overviews linked from the Publica
 
 ## Current homepage arrangement — Broad Reader Entry
 
-Featured, in order: Why Important Questions Are Often Difficult; AI Evolution as an Advancing Approximation Frontier; Inequality in the Context of a Mechanical Model of Society; A Second Life. Additional Papers, in order: Prediction–Attribution Conjugacy in Adaptive Decision Problems; An Analytical Framework for Error and Hallucination in Deployed Generative AI Systems; The Value and Evolution of Governance.
+Featured, in order: Distraction May Be What We Miss; Why Important Questions Are Often Difficult; Inequality in the Context of a Mechanical Model of Society; A Second Life. Additional Papers, in order: AI Evolution as an Advancing Approximation Frontier; Prediction–Attribution Conjugacy in Adaptive Decision Problems; An Analytical Framework for Error and Hallucination in Deployed Generative AI Systems; The Value and Evolution of Governance.
 
-Selected Publications, `#publications`, View all publications, all six Research Questions, and other homepage sections remain intact. The sitemap retains 21 canonical URLs.
+Selected Publications, `#publications`, View all publications, seven Research Questions, and other homepage sections remain intact. The sitemap contains 22 canonical URLs, including the foundational-paper page.
